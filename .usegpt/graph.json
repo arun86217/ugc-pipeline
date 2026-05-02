@@ -1,0 +1,161 @@
+{
+  "root": "C:\\Users\\DELL\\Desktop\\UGC",
+  "scanned_at": "2026-05-02T02:07:25.856572+00:00",
+  "files": {
+    "app/ui_app.py": {
+      "lang": "python",
+      "summary": "",
+      "symbols": [
+        "select_image",
+        "run_pipeline"
+      ],
+      "imports": [],
+      "size": 911
+    },
+    "LIMITATIONS.md": {
+      "lang": "markdown",
+      "summary": "Limitations",
+      "symbols": [],
+      "imports": [],
+      "size": 856
+    },
+    "README.txt": {
+      "lang": "txt",
+      "summary": "filename: README.txt",
+      "symbols": [],
+      "imports": [],
+      "size": 2915
+    },
+    "requirements.txt": {
+      "lang": "txt",
+      "summary": "",
+      "symbols": [],
+      "imports": [],
+      "size": 0
+    },
+    "scripts/augment_video.py": {
+      "lang": "python",
+      "summary": "",
+      "symbols": [],
+      "imports": [],
+      "size": 1020
+    },
+    "scripts/copy_video.py": {
+      "lang": "python",
+      "summary": "",
+      "symbols": [],
+      "imports": [],
+      "size": 378
+    },
+    "scripts/create_schedule.py": {
+      "lang": "python",
+      "summary": "",
+      "symbols": [],
+      "imports": [],
+      "size": 516
+    },
+    "scripts/extract_metadata.py": {
+      "lang": "python",
+      "summary": "",
+      "symbols": [],
+      "imports": [],
+      "size": 700
+    },
+    "scripts/face_consistency.py": {
+      "lang": "python",
+      "summary": "",
+      "symbols": [
+        "get_face_embedding",
+        "compare_faces"
+      ],
+      "imports": [],
+      "size": 555
+    },
+    "scripts/generate_captions.py": {
+      "lang": "python",
+      "summary": "",
+      "symbols": [],
+      "imports": [],
+      "size": 545
+    },
+    "scripts/pose_extract.py": {
+      "lang": "python",
+      "summary": "",
+      "symbols": [],
+      "imports": [],
+      "size": 480
+    },
+    "scripts/pose_to_image.py": {
+      "lang": "python",
+      "summary": "",
+      "symbols": [],
+      "imports": [],
+      "size": 765
+    },
+    "scripts/pose_to_image_fast.py": {
+      "lang": "python",
+      "summary": "",
+      "symbols": [],
+      "imports": [],
+      "size": 536
+    },
+    "scripts/pose_to_image_onnx.py": {
+      "lang": "python",
+      "summary": "",
+      "symbols": [],
+      "imports": [],
+      "size": 152
+    },
+    "scripts/pose_to_image_onnx_fast.py": {
+      "lang": "python",
+      "summary": "",
+      "symbols": [],
+      "imports": [],
+      "size": 767
+    },
+    "scripts/pose_warp_fast.py": {
+      "lang": "python",
+      "summary": "",
+      "symbols": [],
+      "imports": [],
+      "size": 257
+    },
+    "scripts/process_media.py": {
+      "lang": "python",
+      "summary": "",
+      "symbols": [],
+      "imports": [],
+      "size": 1022
+    },
+    "scripts/replicate_video.py": {
+      "lang": "python",
+      "summary": "",
+      "symbols": [
+        "process_variant"
+      ],
+      "imports": [],
+      "size": 754
+    },
+    "scripts/setup.py": {
+      "lang": "python",
+      "summary": "",
+      "symbols": [],
+      "imports": [],
+      "size": 202
+    },
+    "scripts/transform_video.py": {
+      "lang": "python",
+      "summary": "",
+      "symbols": [],
+      "imports": [],
+      "size": 582
+    },
+    "scripts/upscale.py": {
+      "lang": "python",
+      "summary": "",
+      "symbols": [],
+      "imports": [],
+      "size": 221
+    }
+  }
+}
